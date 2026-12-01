@@ -2,10 +2,7 @@ import utils
 from collections import Counter
 
 if __name__ == '__main__':
-    nums = []
-    with open('input/day1.txt','r') as fid:
-        for line in fid.readlines():
-            nums.append(int(line.strip()))
+    nums = utils.readin(1, cast='int')
    
     c = Counter()
     c.update(nums)
